@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Source of Media</title>
+  <style>
+    :root {
+      --bg: #dacecc;
+      --card: #0c214e;
+      --text: #ffffff;
+      --muted: #9ca3af;
+      --accent: #4c91af;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #050c2b, #5a6e99);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 6000px;
+      margin: 0 auto;
+    }
+
+    nav {
+      margin-top: 2rem;
+    }
+
+    nav a {
+      color: var(--text);
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .project p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 0.75rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .skill {
+      background: #46538b52;
+      border: 1px solid #a7b4c0;
+      padding: 0.4rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Digital Portfolio</h1>
+    <p> Developer • Designer • Creative Thinker</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#Contact">Contact</a>
+
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        Hello! I'm a passionate developer focused on building clean, modern, and
+        user-friendly digital experiences. I enjoy turning ideas into real-world
+        solutions using code and creativity.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card project">
+        <h3>Print Media</h3>
+        <p>
+          Print media refers to all forms of physical, printed paper publications such as newspapers, magazines, books and journals.</p>
+        <a href="page 2.html">View Project →</a>
+
+      </div>
+      <div class="card project">
+        <h3>Broardcast Media</h3>
+        <p> Broadcast media is a way to send audio/video information (like news, shows, music) electronically from one source to a huge audience at the same time, using channels like TV, radio, and online streaming (podcasts, YouTube) to inform and entertain masses.</p>
+        <a href="page 2.html">View Project →</a>
+      </div>
+      <div class="card project">
+        <h3>New Media</h3>
+        <p>New media is any media — from newspaper articles and blogs to music and podcasts — that are delivered digitally. From a website or email to mobile phones and streaming apps, any internet-related form of communication falls under its umbrella.</p>
+        <a href="page 2.html">View Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">Word</span>
+        <span class="skill">PPT</span>
+        <span class="skill">Hardware</span>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="Contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p><a href="jayjayrita04@gmail.com">jayjayrita04@gmail.com</a></p>
+      <p><a href="ralphfranco45@email.com">jralphfranco45@email.com</a></p>
+      <p><a href="zairarobles0308@email.com">zairarobles0308@email.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> We Doesn't Deserve It.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
